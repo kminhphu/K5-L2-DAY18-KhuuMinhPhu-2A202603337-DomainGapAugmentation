@@ -1,0 +1,14 @@
+{
+  "note": "Lọc chỉ lấy ảnh synthetic ban ngày không sương mù (night=0, fog=0) và giảm xuống 100 ảnh để giảm lệch miền với ảnh thật và tránh lấn át 30 ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
